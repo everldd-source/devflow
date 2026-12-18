@@ -1,0 +1,46 @@
+{
+  "collaboration": "solo",
+  "pace": "step",
+  "parallelFeatures": 1,
+  "maxRepairAttempts": 3,
+  "blocked": "continue-independent",
+  "progress": true,
+  "syncDocs": true,
+  "models": {
+    "coordinator": "GPT-6.3 Astra / max",
+    "implementer": "GPT-6.3 Astra / max",
+    "pro": "GPT-6.3 Astra · Pro · 6/6",
+    "cbc": "deepseek-v4.1-flash / max",
+    "neon": "gemini-4-neon-xhigh"
+  },
+  "review": {
+    "self": true,
+    "solo": {
+      "proDesign": "project",
+      "neon": false,
+      "proFinal": "project"
+    },
+    "mmd": {
+      "proDesign": true,
+      "neon": true,
+      "proFinal": true
+    },
+    "autoRepair": true
+  },
+  "testing": {
+    "incremental": true,
+    "functionalRegression": false,
+    "boundaryRegression": false,
+    "fullSuite": false,
+    "fullRegression": false,
+    "performance": false
+  },
+  "delivery": {
+    "buildType": "Release",
+    "buildPerItem": true,
+    "candidateRecord": true,
+    "commitPerItem": true,
+    "backup": "project",
+    "recoveryRecord": true
+  }
+}

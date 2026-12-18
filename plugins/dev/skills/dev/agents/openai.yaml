@@ -1,0 +1,4 @@
+interface:
+  display_name: "DevFlow"
+  short_description: "开发协作总入口"
+  default_prompt: "$dev:dev"

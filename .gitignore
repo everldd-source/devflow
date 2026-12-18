@@ -1,0 +1,13 @@
+# Track only the marketplace, plugin source and repository documentation.
+*
+!*/
+!/.gitignore
+!/README.md
+!/SPEC.md
+!/DESIGN.md
+!/.agents/plugins/marketplace.json
+!/plugins/dev/.codex-plugin/plugin.json
+!/plugins/dev/skills/*/SKILL.md
+!/plugins/dev/skills/*/agents/openai.yaml
+!/plugins/dev/skills/dev/references/*.md
+!/plugins/dev/skills/dev/references/defaults.json

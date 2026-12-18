@@ -1,0 +1,4 @@
+interface:
+  display_name: "DevFlow: Config"
+  short_description: "配置管理"
+  default_prompt: "$dev:config"

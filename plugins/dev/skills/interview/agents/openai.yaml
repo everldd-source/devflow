@@ -1,0 +1,4 @@
+interface:
+  display_name: "DevFlow: Interview"
+  short_description: "需求访谈"
+  default_prompt: "$dev:interview"

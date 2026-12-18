@@ -1,0 +1,4 @@
+interface:
+  display_name: "DevFlow: MMD"
+  short_description: "多模型编排"
+  default_prompt: "$dev:mmd"

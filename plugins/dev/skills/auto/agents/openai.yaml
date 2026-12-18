@@ -1,0 +1,4 @@
+interface:
+  display_name: "DevFlow: Auto"
+  short_description: "连续自主执行"
+  default_prompt: "$dev:auto"

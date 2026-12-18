@@ -1,0 +1,4 @@
+interface:
+  display_name: "DevFlow: Status"
+  short_description: "查看任务状态"
+  default_prompt: "$dev:status"

@@ -1,0 +1,34 @@
+{
+  "name": "dev",
+  "version": "1.0.1",
+  "description": "DevFlow 开发协作与多模型交付：轻量需求访谈、单模型与多模型切换、连续执行和逐步确认。",
+  "author": {
+    "name": "DevFlow"
+  },
+  "keywords": [
+    "dev",
+    "devflow",
+    "interview",
+    "mmd",
+    "solo",
+    "auto",
+    "step",
+    "开发协作"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "DevFlow",
+    "shortDescription": "开发协作与多模型交付",
+    "longDescription": "从需求访谈到逐项交付。独立选择协作方式与推进节奏，查看配置、授权、进度和验收结果。",
+    "developerName": "DevFlow",
+    "category": "Productivity",
+    "capabilities": [
+      "Instructions"
+    ],
+    "defaultPrompt": [
+      "$dev:dev",
+      "$dev:interview",
+      "$dev:config"
+    ]
+  }
+}

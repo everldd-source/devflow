@@ -1,0 +1,4 @@
+interface:
+  display_name: "DevFlow: Reset"
+  short_description: "恢复默认配置"
+  default_prompt: "$dev:reset"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "DevFlow: Config All"
+  short_description: "查看全部配置"
+  default_prompt: "$dev:config-all"

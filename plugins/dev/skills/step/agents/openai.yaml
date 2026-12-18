@@ -1,0 +1,4 @@
+interface:
+  display_name: "DevFlow: Step"
+  short_description: "逐步确认"
+  default_prompt: "$dev:step"

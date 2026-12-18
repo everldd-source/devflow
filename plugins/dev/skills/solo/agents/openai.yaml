@@ -1,0 +1,4 @@
+interface:
+  display_name: "DevFlow: Solo"
+  short_description: "主模型独立执行"
+  default_prompt: "$dev:solo"
