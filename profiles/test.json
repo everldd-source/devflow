@@ -1,0 +1,11 @@
+{
+  "collaboration": "solo",
+  "pace": "step",
+  "review": {
+    "autoRepair": false
+  },
+  "delivery": {
+    "buildPerItem": false,
+    "commitPerItem": false
+  }
+}

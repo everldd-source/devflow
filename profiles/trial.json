@@ -1,0 +1,15 @@
+{
+  "collaboration": "solo",
+  "pace": "step",
+  "syncDocs": false,
+  "review": {
+    "autoRepair": false
+  },
+  "testing": {
+    "incremental": false
+  },
+  "delivery": {
+    "buildPerItem": false,
+    "commitPerItem": false
+  }
+}

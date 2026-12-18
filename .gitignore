@@ -1,10 +1,13 @@
-# Track only the marketplace, plugin source and repository documentation.
+# Track only the marketplace, plugin source, device templates and documentation.
 *
 !*/
 !/.gitignore
 !/README.md
 !/SPEC.md
 !/DESIGN.md
+!/profiles/dev.json
+!/profiles/test.json
+!/profiles/trial.json
 !/.agents/plugins/marketplace.json
 !/plugins/dev/.codex-plugin/plugin.json
 !/plugins/dev/skills/*/SKILL.md
