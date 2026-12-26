@@ -1,6 +1,6 @@
 {
   "name": "dev",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "DevFlow 开发协作与多模型交付：轻量需求访谈、单模型与多模型切换、连续执行和逐步确认。",
   "author": {
     "name": "DevFlow"
