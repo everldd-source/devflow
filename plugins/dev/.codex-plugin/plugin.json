@@ -1,7 +1,7 @@
 {
   "name": "dev",
-  "version": "1.0.4",
-  "description": "DevFlow 开发协作与多模型交付：轻量需求访谈、单模型与多模型切换、连续执行和逐步确认。",
+  "version": "1.1.0",
+  "description": "DevFlow 提供聊天配置向导、逐项配置管理、需求访谈、单模型与多模型协作、连续执行和逐步确认。",
   "author": {
     "name": "DevFlow"
   },
@@ -19,7 +19,7 @@
   "interface": {
     "displayName": "DevFlow",
     "shortDescription": "开发协作与多模型交付",
-    "longDescription": "从需求访谈到逐项交付。独立选择协作方式与推进节奏，查看配置、授权、进度和验收结果。",
+    "longDescription": "通过聊天配置向导选择协作方式和执行节奏，按需查看或修改配置，管理需求访谈、开发交付、授权、进度和验收结果。",
     "developerName": "DevFlow",
     "category": "Productivity",
     "capabilities": [

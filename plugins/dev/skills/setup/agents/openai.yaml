@@ -1,0 +1,4 @@
+interface:
+  display_name: "DevFlow: Setup"
+  short_description: "聊天配置向导"
+  default_prompt: "$dev:setup"
