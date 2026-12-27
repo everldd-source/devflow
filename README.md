@@ -7,13 +7,36 @@ DevFlow 是用于需求访谈、开发协作和交付审查的个人 Codex 插�
 - [总入口与使用方式](plugins/dev/skills/dev/SKILL.md)
 - [需求说明](SPEC.md)和[设计说明](DESIGN.md)
 
-## 1.2.0 · Auto 与原生 Goal（源码阶段）
+## 1.2.0 版本说明 · Auto 与原生 Goal
 
-已接入 [Goal 规则](plugins/dev/skills/dev/references/goal.md)。保留 12 个入口、15 个主配置项和 Solo + Step 默认组合。原 29 个固定子项保留，新增两项，共 31 个。旧偏好无需迁移。本版尚待[集成验收](SPEC.md#goal-验收清单)，不代表已安装、发布或已在当前宿主启用自动写入。
+2026-12-27 发布。保留 `dev@devflow`、12 个入口、15 个主配置项及 Solo + Step 内置默认组合。原 29 个固定子项全部保留，新增 15.6 和 15.7，共 31 个。已有个人偏好无需迁移。详见 [Goal 规则](plugins/dev/skills/dev/references/goal.md)。
 
 - **主动执行 `$dev:auto`** 即请求为当前任务建立或复用 Goal。先展示目标与问题、路径、验收标准、步骤顺序。无任务也展示四项并列缺口，直接补答即可。条件满足后回读核实并推进，不重复询问是否创建或开工。缺少保护时只保留草稿并说明原因。
 - **只要普通 Auto** 时，用 Setup、Config 设置节奏或明确仅修改节奏。15.6 原生 Goal 策略默认在普通 Auto 长期任务确认时提示，提示不授权。15.7 执行保护默认严格。Solo 受限方式还须符合单人独立聊天、低风险等条件，按任务明确接受剩余风险。测试和外发仍须各自授权。
-- **查看状态** 用 `$dev:status Goal` 或 `$dev:status-all`。宿主决定是否接续。业务完成、原生完成回执、当前目标和后续调度分别显示。Step、访谈和 Reset 不自动暂停原生目标，后续唤醒不会替代用户确认。详见[保护条件与证据](DESIGN.md#验证证据与放行条件)。
+- **查看状态** 用 `$dev:status Goal` 或 `$dev:status-all`。宿主决定是否接续。业务完成、原生完成回执、当前目标和后续调度分别显示。
+
+**使用限制**　隔离环境已验证三阶段接续、整改复验、远程备份及原目标结案。[96 项验收](SPEC.md#goal-验收清单)尚未全部完成。默认严格保护下，宿主缺少必要写入保护时会停止自动建目标。Step、访谈和 Reset 不自动暂停原生 Goal。即使业务已停，活动目标仍可能唤醒 Agent 并消耗 Token。需要暂停时，请明确要求暂停当前原生 Goal 并核对返回状态。详见[保护条件与证据](DESIGN.md#验证证据与放行条件)。
+
+### 在其他设备同步或安装
+
+适用于支持 Git 插件市场的 Codex 环境。以下命令在目标设备执行，需使用支持相应子命令的 Codex CLI。
+
+已安装且跟踪本仓库 `main` 的设备可直接更新并核对版本。
+
+```shell
+codex plugin marketplace upgrade devflow
+codex plugin list --marketplace devflow --json
+```
+
+首次安装时，先添加市场，再安装插件。已添加市场的设备可跳过第一行。
+
+```shell
+codex plugin marketplace add everldd-source/devflow --ref main
+codex plugin add dev@devflow
+codex plugin list --marketplace devflow --json
+```
+
+核对插件标识 `dev@devflow`、版本和启用状态，在新聊天中用 `$dev:status` 查看当前配置。`main` 会跟随后续提交。要核对本次发布的固定内容，请查看 [v1.2.0](https://github.com/everldd-source/devflow/releases/tag/v1.2.0)。个人偏好和聊天授权不会随 Git 仓库同步。
 
 ## 1.1.1 版本说明 · 外部 Pro 调用渠道规范
 
