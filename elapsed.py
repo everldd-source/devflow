@@ -2,8 +2,11 @@
 
 
 def format_elapsed(seconds: int) -> str:
-    """Display a non-negative duration, preserving minutes and seconds."""
+    """Display elapsed time as MM:SS or, from one hour onward, HH:MM:SS."""
     if seconds < 0:
         raise ValueError("seconds must be non-negative")
     minutes, seconds = divmod(seconds, 60)
-    return f"{minutes % 60:02d}:{seconds:02d}"
+    hours, minutes = divmod(minutes, 60)
+    if hours:
+        return f"{hours:02d}:{minutes:02d}:{seconds:02d}"
+    return f"{minutes:02d}:{seconds:02d}"
