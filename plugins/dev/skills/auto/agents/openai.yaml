@@ -1,4 +1,4 @@
 interface:
   display_name: "DevFlow: Auto"
-  short_description: "连续自主执行"
+  short_description: "核对四项目标信息，请求建立或复用当前任务 Goal 并连续推进"
   default_prompt: "$dev:auto"

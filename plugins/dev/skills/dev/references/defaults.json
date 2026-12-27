@@ -41,6 +41,8 @@
     "candidateRecord": true,
     "commitPerItem": true,
     "backup": "project",
-    "recoveryRecord": true
+    "recoveryRecord": true,
+    "goalPolicy": "offer-on-auto",
+    "goalProtection": "strict"
   }
 }
