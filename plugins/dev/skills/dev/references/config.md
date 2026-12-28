@@ -46,7 +46,7 @@
 | --- | --- | --- |
 | 01 | 协作：solo / mmd | `collaboration` |
 | 02 | 节奏：step / auto | `pace` |
-| 03 | 03.1 协调、03.2 实施及返工、03.3 外部 Pro、03.4 CBC、03.5 Neon | `models` 下 coordinator、implementer、pro、cbc、neon |
+| 03 | 03.1 协调、03.2 实施及返工、03.3 外部 Pro（默认目标，界面选择由用户管理）、03.4 CBC、03.5 Neon | `models` 下 coordinator、implementer、pro、cbc、neon |
 | 04 | 04.1 自审、04.2 Pro 设计审查、04.3 Neon 逐项复审、04.4 Pro 批次终审、04.5 自动返工 | 04.1、04.5 为 `review.self`、`review.autoRepair`；中间三项取 `review.solo` 或 `review.mmd` 下 proDesign、neon、proFinal |
 | 05 | 05.1 增量、05.2 全量测试、05.3 全量回归 | `testing` 下 incremental、fullSuite、fullRegression |
 | 06 | 局部功能回归 | `testing.functionalRegression` |
@@ -128,7 +128,7 @@
 
 逐角色分列目标、渠道、可用性与调用记录。03.1 至 03.5 依次对应主聊天、独立实施子代理、外部 ChatGPT、官方 cbc、官方 agy。Solo 的协调与实施跟随实际主聊天，选例与核对由主模型负责，默认不派代理或外发；不把 MMD 目标当作 Solo 实调。
 
-03.3 外部 Pro 仅展示默认目标并注明界面选择由用户管理。渠道和调用结果按[外部 Pro](channels.md#外部-pro)据实列出，不查询候选模型，不要求实调配置证据。
+Solo 和 MMD 展示 03.3 时均按 K01 在该行注明“默认目标，界面选择由用户管理”。完整菜单、编号查询和向导一致。渠道和调用结果按[外部 Pro](channels.md#外部-pro)据实列出，不查询候选模型，不要求实调配置证据。
 
 其余角色查看只用已有证据，缺失标未核实或未调用。只在明确变更或实际使用对应角色时核对渠道、能力、型号和强度；不列猜测的候选，不自动替换、改界面或试发材料。无法核实时标待核实；仅在有明确型号或渠道要求而实际使用前仍无法核实时，阻断相应操作。Solo 跟随主聊天时遵守 [L01](solo.md#l01-主模型)。实际外发另遵[渠道规则](channels.md)。
 
