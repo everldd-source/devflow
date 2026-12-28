@@ -7,6 +7,17 @@ DevFlow 是用于需求访谈、开发协作和交付审查的个人 Codex 插�
 - [总入口与使用方式](plugins/dev/skills/dev/SKILL.md)
 - [需求说明](SPEC.md)和[设计说明](DESIGN.md)
 
+## 开发版 · 独立运行（未发布）
+
+`develop` 的插件自带必要规则，无须创建全局或项目 AGENTS.md，也无须复制个人配置。已有的授权限制和强制要求继续生效。只读使用安装目录。查询用 `$dev:config`，完整查看用 `$dev:config-all`。
+
+- **配置。** 内置默认、个人默认、聊天和任务逐层覆盖。直接选协作方式或节奏默认沿用到本聊天结束，其他普通直接设置默认仅本次或下一任务。只有明确要求保存个人默认时才写入偏好文件。
+- **审查。** [必要咨询](plugins/dev/skills/dev/references/delivery.md#强制咨询与审查复用)不随可选审查关闭。外部 Pro 默认使用官方内置浏览器。调用与材料外发分别核权。结果不明不重发，CBC 的限定补取见[四条恢复规则](plugins/dev/skills/dev/references/channels.md#cbc-异常恢复)。
+- **备份。** [本地备份](plugins/dev/skills/dev/references/delivery.md#git-本地与远程备份)在 Git 中提交，远程备份须有明确依据并回读同名分支。只要求本地备份时不推送。本次不备份仍保留适用的开发前远端核验。
+- **验证。** 构建、测试和发布分别核权。测试预选不授予执行权限。验收范围见[独立化专项清单](SPEC.md#独立化专项验收清单)与[原有 Goal 清单](SPEC.md#goal-验收清单)。
+
+下方安装命令跟踪正式市场 `main`。开发候选沿用现有版本字段，须按来源和提交区分。正式 1.2.0 仍有旧渠道依赖，各设备核实新插件已加载前应保留兼容条件。升级、卸载或回退前请核对[版本组合](DESIGN.md#兼容与回退)，不要把开发目录接入正式安装缓存。
+
 ## 1.2.0 版本说明 · Auto 与原生 Goal
 
 2026-12-27 发布。保留 `dev@devflow`、12 个入口、15 个主配置项及 Solo + Step 内置默认组合。原 29 个固定子项全部保留，新增 15.6 和 15.7，共 31 个。已有个人偏好无需迁移。详见 [Goal 规则](plugins/dev/skills/dev/references/goal.md)。
@@ -42,12 +53,12 @@ codex plugin list --marketplace devflow --json
 
 2026-12-27 发布。保留 `dev@devflow`、12 个入口、15 个主配置项及 29 个固定子项。无需迁移已有个人配置。
 
-- 外部 Pro 调用渠道统一遵循全局 AGENTS.md「外部 Pro 调用渠道」。
+- 该历史版本从全局 AGENTS.md 获取外部 Pro 渠道规则。
 - 默认使用 Codex 官方内置浏览器，未经用户明确授权不得自行更换调用渠道。
 - 保留项目渠道限制、实际模型核验、外发授权、浏览器就绪检查及重复提交防护。
 - 不改变 MMD、Solo、Auto、Step 的审查要求、确认节点及执行节奏。
 
-使用本版本前，请确认全局 AGENTS.md 已包含「外部 Pro 调用渠道」条款。
+该版本及沿用此约定的 1.2.0 依赖原渠道章节。独立化开发版由插件自身提供渠道规则。
 
 详见[渠道与隔离](plugins/dev/skills/dev/references/channels.md)。
 
