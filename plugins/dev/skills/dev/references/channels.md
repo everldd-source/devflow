@@ -42,7 +42,7 @@
 1. **实际空清单**。本次运行明确报告实际可用工具清单为空，覆盖延迟加载和外部工具。缺少字段不能当作空清单。
 2. **官方强制拒绝**。允许工具已注册，但须以官方机制的覆盖范围和隔离验证证明全部直接及间接调用都在执行前被拒绝。动态新增和未知工具默认拒绝，权限机制缺失、出错或超时也不能放行。仅逐名禁用已知工具、拦截需审批的动作或声明拒绝规则不够。
 
-首次完整验证所选方式，含允许和拒绝分例。条件未变时沿用完整验证记录，每次发送前仍复核实际程序及依赖、版本、模型、配置来源、启动参数、环境和本次有效隔离。条件变化、重新初始化或异常时停止并重新核实。必须输入才能验证时，仅在另获隔离验证授权且满足订阅等前提时使用无项目内容的合成样例。不得仅凭版本、历史通过、上轮清单、提示词、权限弹窗、模型承诺、配置意图或未观察到调用放行，不用发送后证据追认。
+首次完整验证所选方式，含允许和拒绝分例。强制拒绝须有官方覆盖依据并验证代表性故障，无需穷举。日常复用验证记录，发送前只核对实际程序及依赖、版本、模型、配置来源与有效配置、启动参数、环境、新会话和有效隔离仍符合已验证条件。条件变化、重新初始化或异常时暂停相关发送，重新核实，必要时复验受影响的部分。影响范围不明时重新完整验证。必须输入才能验证时，仅在另获隔离验证授权且满足订阅等前提时使用无项目内容的合成样例。不得仅凭版本、历史通过、上轮清单、提示词、权限弹窗、模型承诺、配置意图或未观察到调用放行，不用发送后证据追认。
 
 日常检查随调用完成，不逐项展示或重复索取仍有效的授权。证据矛盾、存在可执行工具或条件不明时，项目材料零发送。关闭输入，仅暂停依赖该渠道的工作，说明阻碍、发送状态及恢复条件。条件未变不重复试探。无相应审查义务且符合其他要求的 Solo 可继续。不得自动换模式、代审或跳过必要选例、核对、复审、双审及终审。
 
@@ -52,7 +52,7 @@
 
 - 从首次探测起，每次启动（含登录、选例、核对、补取及返工）都显式携带 `--no-plugin-management`。核对插件安装、加载、设置、市场缓存时间戳及新增下载文件和字节数，区分运行时编译缓存。参数不支持、发生异常刷新或无法确认时停止，不移除参数重试，不靠事后删缓存达标。
 - 业务调用固定 `cbc -p --model deepseek-v4.1-flash --effort max --no-plugin-management --output-format json`，不配置 fallback。使用单个实参 `--tools=`，同时传 `--strict-mcp-config`、`--mcp-config` 与 `{"mcpServers":{}}`、`--settings` 与 `{"disableAllHooks":true}`、`--setting-sources` 与 `project,local`。能无状态完成时加 `--no-session-persistence`。保留空值和 JSON 引号，不拼接 shell 命令。
-- **发前核对。** 保持 Hooks 关闭、插件未加载。可在同一进程做无敏感预检；跨进程时，须在发送前逐项证明上述条件、工具注册及权限行为等效。同一进程也须确认预检后隔离仍有效。流式预检使用 `--input-format stream-json --output-format stream-json --verbose`，不得代替业务的完整单一 JSON。同一进程再次初始化时，前一轮成功结果和空清单不能证明下一轮在输入前已隔离。
+- **发前核对。** 保持 Hooks 关闭、插件未加载。空参数解析一致、插件管理关闭、逐名过滤后的清单或帮助输出均不能单独证明实际隔离。可在同一进程做无敏感预检；跨进程时，须在发送前逐项证明上述条件、工具注册及权限行为等效。同一进程也须确认预检后隔离仍有效。流式预检使用 `--input-format stream-json --output-format stream-json --verbose`，不得代替业务的完整单一 JSON。同一进程再次初始化时，前一轮成功结果和空清单不能证明下一轮在输入前已隔离。
 - 对空参数仍暴露工具的版本，追加 `--disallowedTools`，按该版本隔离初始化清单逐名传独立实参。只接受明确工具标识符，不用 `*` 代替，不从模型正文取名或执行工具文本。采用空清单证明时，核对同一会话的 `system/init` 和实际模型，`tools` 与 `mcp_servers` 均须明确为 `[]`。仅有 `initialize` 成功或 `dontAsk` 不能证明全部拒绝。详见[官方 CLI 参考](https://www.codebuddy.ai/docs/cli/cli-reference)及[无头模式](https://www.codebuddy.ai/docs/cli/headless)。
 - 第一次只请 CBC 输出「标准编号、场景、输入、预期」。第二次使它看到原来的标准和所选场景，再补「实际测试标识、实跑数、实际结果、失败或跳过原因」的脱敏摘要。要求逐项给出「符合 / 不符合 / 证据不足」及缺口。实际命令和原始输出留在 Astra 本地，不向 CBC 提供读仓权限来补证。
 
@@ -73,7 +73,7 @@
 
 - 只经未修改的 Google Antigravity CLI。用 `agy --no-server models` 核对 `gemini-4-neon-xhigh` 可选。使用 `--no-server --disable-slash-commands --model gemini-4-neon-xhigh`，不连接共享服务。若用专用[主会话配置](https://antigravity.google/docs/subagents/?tab=cli)，仅在隔离环境使用 `--agent` 指定无依赖、`tools: []`、`excludeDefaultComponents: true`、`subagent: false` 的已核准定义，核实实际命中。
 - 使用[无头流式输入](https://antigravity.google/docs/cli/headless/) `--input-format stream-json --output-format stream-json`，不把材料放入启动参数。先读首个 `init`，核对会话标识、工作目录、模型、权限模式及指定的主会话。必须在实际接收进程核实上述任一证明，不能借用另一进程的清单。仅当 `init.tools` 明确为空或已证明官方强制拒绝全部工具，且所有共用条件满足时，才向同一进程写入一条获准请求。否则关闭输入，不能改用 `-p` 试发。
-- 可用官方 [`agy usage --json`](https://antigravity.google/docs/cli/commands/usage/) 查询模型组额度，仍须核对实际账号适用的[超额规则](https://antigravity.google/docs/plans/)。保留会话级 `--settings` 的[拒绝规则](https://antigravity.google/docs/permissions/?tab=cli)作为附加保护。核对强制拒绝时优先查 `search_web`、`invoke_subagent` 和动态工具。网址拒绝不能证明搜索被禁，命中指定 Agent 也不证明工具已禁用。[用户或工作区钩子](https://antigravity.google/docs/hooks/?tab=cli)执行失败可继续运行，不能作为强制拒绝证明。
+- 可用官方 [`agy usage --json`](https://antigravity.google/docs/cli/commands/usage/) 查询模型组额度，仍须核对实际账号适用的[超额规则](https://antigravity.google/docs/plans/)。保留会话级 `--settings` 的[拒绝规则](https://antigravity.google/docs/permissions/?tab=cli)作为附加保护。按版本核对下载等独立权限，不能假设网址规则覆盖下载。核对强制拒绝时优先查 `search_web`、`invoke_subagent` 和动态工具。网址拒绝不能证明搜索被禁，命中指定 Agent 也不证明工具已禁用。[用户或工作区钩子](https://antigravity.google/docs/hooks/?tab=cli)执行失败可继续运行，不能作为强制拒绝证明。
 
 ```json
 {
