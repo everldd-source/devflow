@@ -6,6 +6,7 @@
   },
   "delivery": {
     "buildPerItem": false,
-    "commitPerItem": false
+    "backupMode": "manual",
+    "autoPush": false
   }
 }

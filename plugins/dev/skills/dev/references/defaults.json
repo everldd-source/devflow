@@ -4,8 +4,11 @@
   "parallelFeatures": 1,
   "maxRepairAttempts": 3,
   "blocked": "continue-independent",
-  "progress": true,
+  "progress": false,
   "syncDocs": true,
+  "executionStats": false,
+  "artifactList": false,
+  "resultDisplay": "resultOnly",
   "models": {
     "coordinator": "GPT-6.3 Astra / max",
     "implementer": "GPT-6.3 Astra / max",
@@ -39,8 +42,8 @@
     "buildType": "Release",
     "buildPerItem": true,
     "candidateRecord": true,
-    "commitPerItem": true,
-    "backup": "project",
+    "backupMode": "perTask",
+    "autoPush": true,
     "recoveryRecord": true,
     "goalPolicy": "offer-on-auto",
     "goalProtection": "strict"

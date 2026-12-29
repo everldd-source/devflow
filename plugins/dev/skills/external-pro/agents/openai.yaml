@@ -1,0 +1,4 @@
+interface:
+  display_name: "DevFlow: External Pro"
+  short_description: "调用外部 Pro 并核实回复"
+  default_prompt: "$dev:external-pro"

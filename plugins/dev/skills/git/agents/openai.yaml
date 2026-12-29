@@ -1,0 +1,4 @@
+interface:
+  display_name: "DevFlow: Git"
+  short_description: "查看仓库状态与管理 Git 备份"
+  default_prompt: "$dev:git"

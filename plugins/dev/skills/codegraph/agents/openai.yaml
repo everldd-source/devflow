@@ -1,0 +1,4 @@
+interface:
+  display_name: "DevFlow: CodeGraph"
+  short_description: "检查索引状态并优先查询代码"
+  default_prompt: "$dev:codegraph"
