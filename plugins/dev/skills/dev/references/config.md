@@ -75,7 +75,7 @@ Config、Config All、Setup 和其他入口展示配置时共用以下菜单。�
 
 以下仅供读取和保存配置。按子编号顺序逐项对应。普通值以 [defaults.json](defaults.json) 为准，分组标题不另存字段。
 
-- 01、02 为 `collaboration`（`solo` / `mmd`）、`pace`（`step` / `auto`）。03.1～03.5 为 `models` 下的 `coordinator`、`implementer`、`pro`、`cbc`、`neon`。
+- 01、02 为 `collaboration`（`solo` / `mmd`）、`pace`（`step` / `auto`）。02 仅配置 Step 或 Auto 节奏。本任务选择 Goal 时另列执行入口和请求状态，沿用 Auto 节奏，不新增第三种字段值，不把请求写入个人、聊天偏好或设备模板。03.1～03.5 为 `models` 下的 `coordinator`、`implementer`、`pro`、`cbc`、`neon`。
 - 04.1、04.5 为 `review.self`、`review.autoRepair`。04.2～04.4 取 `review.solo` 或 `review.mmd` 下的 `proDesign`、`neon`、`proFinal`。
 - 05.1～05.3、06～08 为 `testing` 下的 `incremental`、`fullSuite`、`fullRegression`、`functionalRegression`、`boundaryRegression`、`performance`。08 开启时另按 K06。
 - 09.1、09.2、10、11 为 `delivery` 下的 `buildType`、`buildPerItem`、`backupMode`、`autoPush`。10、11 见 [K07](#k07-提交与备份联查)。

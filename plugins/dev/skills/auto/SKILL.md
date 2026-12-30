@@ -1,6 +1,6 @@
 ---
 name: auto
-description: "DevFlow Auto（$dev:auto）：核对四项任务信息，在授权范围内连续推进。保留协作方式，不请求创建原生 Goal。"
+description: "DevFlow Auto（$dev:auto）：核对四项任务信息，在授权范围内连续推进。保留协作方式，不请求创建原生 Goal。讨论、引用或维护插件不启动交付。"
 ---
 
 先读同一插件的 [DevFlow 总规则](../dev/SKILL.md)。按 G01、G03 核对用户原始动作和最终组合，保留协作方式。加载本文件本身不代表用户执行了命令。
