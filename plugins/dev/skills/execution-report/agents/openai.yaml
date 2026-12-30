@@ -1,0 +1,6 @@
+interface:
+  display_name: "DevFlow: 执行统计"
+  short_description: "本轮显示统计，或在本聊天开启后持续显示"
+  default_prompt: "$dev:execution-report"
+policy:
+  allow_implicit_invocation: true

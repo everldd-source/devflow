@@ -1,7 +1,7 @@
 {
   "name": "dev",
-  "version": "2.0.0",
-  "description": "DevFlow 支持需求访谈、配置管理和单模型或多模型协作。可选 Step 逐步确认、Auto 连续执行或 Goal 请求原生目标接续，也可独立使用 CodeGraph、Git 和外部 Pro。",
+  "version": "2.1.0",
+  "description": "DevFlow 支持需求访谈、配置管理和单模型或多模型协作。可选 Step 逐步确认、Auto 连续执行或 Goal 请求原生目标接续，也可独立使用 CodeGraph、Git、外部 Pro 和执行统计。",
   "author": {
     "name": "DevFlow"
   },
@@ -17,13 +17,14 @@
     "codegraph",
     "git",
     "external-pro",
+    "execution-report",
     "开发协作"
   ],
   "skills": "./skills/",
   "interface": {
     "displayName": "DevFlow",
     "shortDescription": "开发协作与多模型交付",
-    "longDescription": "通过聊天向导配置协作方式和执行节奏，管理需求访谈、开发交付、授权、进度及验收。普通 Auto 独立推进，Goal 核实原生目标后复用 Auto，在宿主提供真实后续回合时核对并接续。也可单独查询代码、管理 Git 备份或调用外部 Pro。",
+    "longDescription": "通过聊天向导配置协作方式和执行节奏，管理需求访谈、开发交付、授权、进度及验收。普通 Auto 独立推进，Goal 核实原生目标后复用 Auto，在宿主提供真实后续回合时核对并接续。也可单独查询代码、管理 Git 备份、调用外部 Pro 或在普通聊天中显示执行统计。",
     "developerName": "DevFlow",
     "category": "Productivity",
     "capabilities": [
