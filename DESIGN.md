@@ -40,7 +40,7 @@
 
 ## 独立执行统计设计
 
-**入口注册（E01）**　`.agents/plugins/marketplace.json` 指向 `./plugins/dev`，该目录下的 `.codex-plugin/plugin.json` 以 `./skills/` 为技能根目录。在其下新增 `execution-report/SKILL.md` 和 `execution-report/agents/openai.yaml`，在新会话核对宿主实际发现的 17 个入口及 `$dev:execution-report` 名称。
+**入口注册（E01）**　`.agents/plugins/marketplace.json` 指向 `./plugins/dev`，该目录下的 `.codex-plugin/plugin.json` 以 `./skills/` 为技能根目录。在其下新增 `execution-report/SKILL.md` 和 `execution-report/agents/openai.yaml`。技能菜单显示 `DevFlow: Execution Report`，技能名称为 `execution-report`。在新会话核对宿主实际发现的 17 个入口及 `$dev:execution-report` 调用标识。
 
 **入口与连续性**　`plugins/dev/skills/execution-report/SKILL.md` 及入口元数据允许原生隐式匹配和显式调用。仅当用户主动从菜单单独调用或直接仅发送 `$dev:execution-report` 时，将该操作视为“本聊天开启执行统计”。重复调用沿用同一聊天选择。仅有技能加载、隐式匹配或入口文本出现在示例中不触发开启。普通问题只按需读取该专项及必要配置，不通过总入口启动工作流。首次开启后，在聊天有效上下文中沿用指令，后续问答无需重复指定。无法确定是否重新选中时如实记录，不以输出倒推选中。无需全局规则引用，不增加 Hook、脚本、数据库或后台服务。
 

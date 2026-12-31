@@ -1,5 +1,5 @@
 interface:
-  display_name: "DevFlow: 执行统计"
+  display_name: "DevFlow: Execution Report"
   short_description: "单独调用即从本轮起在当前聊天持续显示执行统计"
   default_prompt: "$dev:execution-report"
 policy:

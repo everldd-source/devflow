@@ -29,7 +29,7 @@ DevFlow 是用于需求访谈、开发协作和交付审查的个人 Codex 插�
 
 ## 2.1.1 · 独立执行统计
 
-从技能菜单单独调用执行统计、仅发送 `$dev:execution-report` 或说“本聊天开启执行统计”，从本次回复起在当前聊天的有效上下文中持续显示统计。重复开启只显示一行。说“本聊天关闭执行统计”即可从当前回复起关闭。单用统计不会启动开发、访谈或 Goal。
+从技能菜单单独调用 `DevFlow: Execution Report`、仅发送 `$dev:execution-report` 或说“本聊天开启执行统计”，从本次回复起在当前聊天的有效上下文中持续显示统计。重复开启只显示一行。说“本聊天关闭执行统计”即可从当前回复起关闭。单用统计不会启动开发、访谈或 Goal。
 
 2.1.0 保留原有 16 个入口，新增 [`$dev:execution-report`](plugins/dev/skills/execution-report/SKILL.md)，共 17 个。沿用[执行统计 15.8](plugins/dev/skills/dev/references/config.md#任务执行汇报偏好)，内置默认关闭，升级无需改写个人设置。
 
