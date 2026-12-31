@@ -1,4 +1,4 @@
 interface:
   display_name: "DevFlow: Setup"
-  short_description: "聊天配置向导"
+  short_description: "通过问答设置当前聊天的开发与交付偏好"
   default_prompt: "$dev:setup"

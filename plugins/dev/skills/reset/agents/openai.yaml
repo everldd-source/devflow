@@ -1,4 +1,4 @@
 interface:
   display_name: "DevFlow: Reset"
-  short_description: "恢复默认配置"
+  short_description: "恢复个人默认并清除临时设置和授权，保留进度与限制"
   default_prompt: "$dev:reset"

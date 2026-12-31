@@ -1,4 +1,4 @@
 interface:
   display_name: "DevFlow: Config"
-  short_description: "配置管理"
+  short_description: "查看、调整或恢复指定配置，明确要求后才测试模型"
   default_prompt: "$dev:config"

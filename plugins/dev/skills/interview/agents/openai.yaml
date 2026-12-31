@@ -1,4 +1,4 @@
 interface:
   display_name: "DevFlow: Interview"
-  short_description: "需求访谈"
+  short_description: "每轮一问澄清需求，暂停交付，访谈结束不自动开工"
   default_prompt: "$dev:interview"

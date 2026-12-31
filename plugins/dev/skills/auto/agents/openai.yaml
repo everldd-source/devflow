@@ -1,4 +1,4 @@
 interface:
   display_name: "DevFlow: Auto"
-  short_description: "核对四项任务信息并连续推进，不请求创建原生 Goal"
+  short_description: "核对四项任务信息后在授权内连续推进，不请求创建原生 Goal"
   default_prompt: "$dev:auto"

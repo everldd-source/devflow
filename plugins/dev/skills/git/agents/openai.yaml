@@ -1,4 +1,4 @@
 interface:
   display_name: "DevFlow: Git"
-  short_description: "查看仓库状态与管理 Git 备份"
+  short_description: "单独调用只查仓库、分支、远端及备份设置，提交和推送分别核实权限"
   default_prompt: "$dev:git"

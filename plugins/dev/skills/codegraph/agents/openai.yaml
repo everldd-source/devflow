@@ -1,4 +1,4 @@
 interface:
   display_name: "DevFlow: CodeGraph"
-  short_description: "检查索引状态并优先查询代码"
+  short_description: "检查安装和项目启用状态，启用后优先查代码，不自动建索引"
   default_prompt: "$dev:codegraph"

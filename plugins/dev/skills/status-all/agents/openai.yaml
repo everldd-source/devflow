@@ -1,4 +1,4 @@
 interface:
   display_name: "DevFlow: Status All"
-  short_description: "查看完整任务状态"
+  short_description: "只读查看完整任务报告，含进度、验证、审查和交付"
   default_prompt: "$dev:status-all"

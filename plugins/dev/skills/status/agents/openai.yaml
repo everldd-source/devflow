@@ -1,4 +1,4 @@
 interface:
   display_name: "DevFlow: Status"
-  short_description: "查看任务状态"
+  short_description: "只读查看任务简报或指定详情，不推进任务"
   default_prompt: "$dev:status"

@@ -1,4 +1,4 @@
 interface:
   display_name: "DevFlow: External Pro"
-  short_description: "调用外部 Pro 并核实回复"
+  short_description: "按授权向外部 Pro 咨询并核实回复，问题未明确时不发送"
   default_prompt: "$dev:external-pro"

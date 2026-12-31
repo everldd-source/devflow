@@ -1,4 +1,4 @@
 interface:
   display_name: "DevFlow: Goal"
-  short_description: "请求建立或复用原生 Goal，核实生效后按 Auto 连续推进"
+  short_description: "本人明确请求建立或复用原生 Goal，核实生效后按 Auto 推进"
   default_prompt: "$dev:goal"

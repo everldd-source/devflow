@@ -1,4 +1,4 @@
 interface:
   display_name: "DevFlow: Config All"
-  short_description: "查看全部配置"
+  short_description: "只读查看全部配置、生效差异及限制"
   default_prompt: "$dev:config-all"

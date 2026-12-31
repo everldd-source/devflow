@@ -58,17 +58,27 @@ DevFlow 是用于需求访谈、开发协作和交付审查的个人 Codex 插�
 
 只查阅专项不启动向导、开发或 Goal。缺少必要规则时按 [G04](plugins/dev/skills/dev/SKILL.md#g04-按需加载) 处理，仅暂停无法满足要求的操作。
 
-| 用途 | 入口 |
-| --- | --- |
-| 总菜单和需求访谈 | `$dev:dev`、`$dev:interview` |
-| 协作方式 | `$dev:solo`、`$dev:mmd` 均可搭配以下三个执行入口 |
-| 逐步确认 | `$dev:step` 按交付节点等待确认 |
-| 连续执行 | `$dev:auto` 在授权内连续推进。无目标关联时不依赖原生 Goal 工具 |
-| 连续执行并请求原生目标 | `$dev:goal` 请求建立或复用原生 Goal，核实生效后按 Auto 推进 |
-| 配置和状态 | `$dev:setup`、`$dev:config`、`$dev:config-all`、`$dev:status`、`$dev:status-all`、`$dev:reset` |
-| [CodeGraph](plugins/dev/skills/codegraph/SKILL.md) | `$dev:codegraph` 分别查看安装和项目启用状态。已安装且启用时优先查询，缺失或不可用时可常规查询。未授权不写索引。 |
-| [Git 管理](plugins/dev/skills/git/SKILL.md) | `$dev:git` 查看仓库、分支、远端及备份设置。提交和推送分别核权。 |
-| [外部 Pro](plugins/dev/skills/external-pro/SKILL.md) | `$dev:external-pro` 按授权咨询。模型选择由用户管理，沿用 ChatGPT 界面当前选择。渠道、材料、附件和结果仍须核实。 |
+当前共 17 个入口。技能菜单中的子入口带有 `DevFlow:` 前缀。Solo 或 MMD 均可搭配 Step、Auto 或 Goal。
+
+| 英文名称 | 调用指令 | 用途 |
+| --- | --- | --- |
+| [DevFlow](plugins/dev/skills/dev/SKILL.md) | `$dev:dev` | 打开协作总菜单，首次使用时按需配置 |
+| [Interview](plugins/dev/skills/interview/SKILL.md) | `$dev:interview` | 每轮一问澄清需求，暂停交付，访谈结束不自动开工 |
+| [Solo](plugins/dev/skills/solo/SKILL.md) | `$dev:solo` | 由主模型独立执行，保留强制咨询和当前推进节奏 |
+| [MMD](plugins/dev/skills/mmd/SKILL.md) | `$dev:mmd` | 按需安排多模型协作，外发材料须另获授权 |
+| [Step](plugins/dev/skills/step/SKILL.md) | `$dev:step` | 按交付节点逐步推进，每个节点等待确认 |
+| [Auto](plugins/dev/skills/auto/SKILL.md) | `$dev:auto` | 核对四项任务信息后在授权内连续推进，不请求创建原生 Goal。无目标关联时不依赖原生 Goal 工具 |
+| [Goal](plugins/dev/skills/goal/SKILL.md) | `$dev:goal` | 本人明确请求建立或复用原生 Goal，核实生效后按 Auto 推进 |
+| [Setup](plugins/dev/skills/setup/SKILL.md) | `$dev:setup` | 通过问答设置当前聊天的开发与交付偏好 |
+| [Config](plugins/dev/skills/config/SKILL.md) | `$dev:config` | 查看、调整或恢复指定配置，明确要求后才测试模型 |
+| [Config All](plugins/dev/skills/config-all/SKILL.md) | `$dev:config-all` | 只读查看全部配置、生效差异及限制，等同 `$dev:config All` |
+| [Status](plugins/dev/skills/status/SKILL.md) | `$dev:status` | 只读查看任务简报或指定详情，不推进任务 |
+| [Status All](plugins/dev/skills/status-all/SKILL.md) | `$dev:status-all` | 只读查看完整任务报告，含进度、验证、审查和交付，等同 `$dev:status All` |
+| [Reset](plugins/dev/skills/reset/SKILL.md) | `$dev:reset` | 恢复个人默认并清除临时设置和授权，保留进度与限制。先看影响可用 `$dev:reset 预览` |
+| [CodeGraph](plugins/dev/skills/codegraph/SKILL.md) | `$dev:codegraph` | 检查安装和项目启用状态，启用后优先查代码，不自动建索引。不可用时可用常规查询，未授权不写索引 |
+| [Git](plugins/dev/skills/git/SKILL.md) | `$dev:git` | 单独调用只查仓库、分支、远端及备份设置，提交和推送分别核实权限 |
+| [External Pro](plugins/dev/skills/external-pro/SKILL.md) | `$dev:external-pro` | 按授权向外部 Pro 咨询并核实回复，问题未明确时不发送。沿用用户在 ChatGPT 界面的选择，核实渠道、材料和附件 |
+| [Execution Report](plugins/dev/skills/execution-report/SKILL.md) | `$dev:execution-report` | 主动单独调用从本轮开启本聊天统计，在有效上下文内沿用，可用自然语言关闭 |
 
 ### 如何选择 Auto 和 Goal
 
