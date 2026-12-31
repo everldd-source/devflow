@@ -1,6 +1,6 @@
 {
   "name": "dev",
-  "version": "2.2.1",
+  "version": "2.3.0",
   "description": "DevFlow 支持需求访谈、配置管理和单模型或多模型协作。可选 Step 逐步确认、Auto 连续执行或 Goal 请求原生目标接续，也可独立使用 CodeGraph、Git、外部 Pro 和执行统计。",
   "author": {
     "name": "DevFlow"

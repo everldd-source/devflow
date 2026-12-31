@@ -9,6 +9,14 @@ DevFlow 是用于需求访谈、开发协作和交付审查的个人 Codex 插�
 - [总入口与使用方式](plugins/dev/skills/dev/SKILL.md)
 - [需求说明](SPEC.md)和[设计说明](DESIGN.md)
 
+## 2.3.0 · 模型配置与测试
+
+输入“查看模型”“模型配置”或 `$dev:config 03` 打开[五列模型专页](plugins/dev/skills/dev/references/config.md#k03-角色及渠道)，查看编号、角色、当前模型、思考深度和最近测试。完整配置仍用四列。A 选配，B 测指定角色，C 测全部，D 恢复单个或全部模型，E 退出。
+
+- **选配**　例如“本聊天将 CBC 设为 deepseek-v4.1-flash，思考深度最大”。仅在当前 CodeBuddy CLI 可核实支持该组合时应用。Codex 协调目标需用户手动切换，实施及返工按有效目标派工。外部 Pro 始终由用户在 ChatGPT 中管理。AGY 是 Antigravity CLI 代码审查角色，兼容旧称 Neon 和原配置键。
+- **测试**　选定后可说“测试一下”，也可说“测试 CBC 和 AGY”。[单次测试](plugins/dev/skills/dev/references/channels.md#模型可用性测试)只做算术问答，不发送项目材料、不启动开发或 Goal。Pro 仅报告渠道状态。隔离或授权不满足时显示未确认并注明未发测。测试结果只在本聊天相应条件下有效，不能代替开发验证或审查。
+- **恢复**　例如“恢复本聊天 AGY 默认模型”。只撤销指定覆盖，保留其他设置和限制。仅明确要求时保存个人默认。CBC、AGY 继续用现有订阅，可能按账号设置计费，不自动购买、切换或付费回退。
+
 ## 2.2.0 · 项目布局与构建迁移
 
 新项目按需采用[默认目录布局](plugins/dev/skills/dev/references/delivery.md#项目布局与文档定位)，需求和设计文档默认放在 `docs/`。已有项目沿用原有约定，不自动迁移。DevFlow 自身的两份文档仍在根目录。
