@@ -3,15 +3,19 @@
 DevFlow 是用于需求访谈、开发协作和交付审查的个人 Codex 插件。
 市场名称为 `devflow`，插件标识为 `dev@devflow`。输入 `$dev` 或 `$devflow` 可查找入口。
 
-**当前正式版为 [2.1.0](https://github.com/everldd-source/devflow/tree/v2.1.0)。** 本开发分支的 2.1.1 是开发候选，尚未正式发布。正式市场继续跟踪 `main`。不要用开发源码替换正式安装，也不要将正式市场改为跟踪 `develop`。
+正式版本以[发布标签](https://github.com/everldd-source/devflow/tags)为准。正式市场继续跟踪 `main`。不要用开发源码替换正式安装，也不要将正式市场改为跟踪 `develop`。
 
 - [市场清单](.agents/plugins/marketplace.json)和[插件版本](plugins/dev/.codex-plugin/plugin.json)
 - [总入口与使用方式](plugins/dev/skills/dev/SKILL.md)
 - [需求说明](SPEC.md)和[设计说明](DESIGN.md)
 
+## 2.2.0 · 项目布局与构建迁移
+
 新项目按需采用[默认目录布局](plugins/dev/skills/dev/references/delivery.md#项目布局与文档定位)，需求和设计文档默认放在 `docs/`。已有项目沿用原有约定，不自动迁移。DevFlow 自身的两份文档仍在根目录。
 
-## 2.1.1 开发候选 · 独立执行统计
+开发候选将构建与测试输出、分发包和长期证据分开，换路径重建无需携带旧输出。参见[构建输出与迁移](plugins/dev/skills/dev/references/delivery.md#构建输出与迁移)和[增量验收判据](SPEC.md#项目布局与文档路径)。
+
+## 2.1.1 · 独立执行统计
 
 从技能菜单单独调用执行统计、仅发送 `$dev:execution-report` 或说“本聊天开启执行统计”，从本次回复起在当前聊天的有效上下文中持续显示统计。重复开启只显示一行。说“本聊天关闭执行统计”即可从当前回复起关闭。单用统计不会启动开发、访谈或 Goal。
 
@@ -252,7 +256,7 @@ codex plugin list --marketplace devflow --json
 
 ## 设备配置模板
 
-2.1.0 正式版和 2.1.1 候选沿用 1.4.0 的三份设备模板。请按插件版本和设备选用一份，不要叠加。下表以设备尚无个人默认配置为前提，未列入模板的字段沿用内置默认值。开发机模板只设置 MMD + Auto，不产生 Goal 请求。
+2.1.0、2.1.1 和 2.2.0 沿用 1.4.0 的三份设备模板。请按插件版本和设备选用一份，不要叠加。下表以设备尚无个人默认配置为前提，未列入模板的字段沿用内置默认值。开发机模板只设置 MMD + Auto，不产生 Goal 请求。
 
 | 设备 | 协作与节奏 | 增量测试预选 | 自动返工、逐项编译 | 备份模式 | 自动推送 | 文档同步 |
 | --- | --- | --- | --- | --- | --- | --- |
