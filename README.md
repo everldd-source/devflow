@@ -9,6 +9,8 @@ DevFlow 是用于需求访谈、开发协作和交付审查的个人 Codex 插�
 - [总入口与使用方式](plugins/dev/skills/dev/SKILL.md)
 - [需求说明](SPEC.md)和[设计说明](DESIGN.md)
 
+新项目按需采用[默认目录布局](plugins/dev/skills/dev/references/delivery.md#项目布局与文档定位)，需求和设计文档默认放在 `docs/`。已有项目沿用原有约定，不自动迁移。DevFlow 自身的两份文档仍在根目录。
+
 ## 2.1.1 开发候选 · 独立执行统计
 
 从技能菜单单独调用执行统计、仅发送 `$dev:execution-report` 或说“本聊天开启执行统计”，从本次回复起在当前聊天的有效上下文中持续显示统计。重复开启只显示一行。说“本聊天关闭执行统计”即可从当前回复起关闭。单用统计不会启动开发、访谈或 Goal。
