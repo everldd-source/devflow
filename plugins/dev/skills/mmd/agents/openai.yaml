@@ -1,4 +1,4 @@
 interface:
   display_name: "DevFlow: MMD"
-  short_description: "按需安排多模型协作，外发材料须另获授权"
+  short_description: "默认启用四个协作角色，按需分工并分别核权"
   default_prompt: "$dev:mmd"

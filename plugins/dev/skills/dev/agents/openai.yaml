@@ -1,4 +1,4 @@
 interface:
   display_name: "DevFlow"
-  short_description: "打开协作总菜单，首次使用时按需配置"
+  short_description: "只读查看协作总菜单、当前组合和权限"
   default_prompt: "$dev:dev"

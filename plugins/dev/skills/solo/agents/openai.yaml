@@ -1,4 +1,4 @@
 interface:
   display_name: "DevFlow: Solo"
-  short_description: "由主模型独立执行，保留强制咨询和当前推进节奏"
+  short_description: "默认由主模型执行，其他角色可单独启用，保留强制咨询"
   default_prompt: "$dev:solo"
