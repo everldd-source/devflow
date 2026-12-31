@@ -16,6 +16,10 @@
     "cbc": "deepseek-v4.1-flash / max",
     "neon": "gemini-4-neon-xhigh"
   },
+  "roleEnabled": {
+    "solo": { "implementer": false, "pro": false, "cbc": false, "neon": false },
+    "mmd": { "implementer": true, "pro": true, "cbc": true, "neon": true }
+  },
   "review": {
     "self": true,
     "solo": {
