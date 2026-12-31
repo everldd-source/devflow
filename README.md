@@ -9,6 +9,10 @@ DevFlow 是用于需求访谈、开发协作和交付审查的个人 Codex 插�
 - [总入口与使用方式](plugins/dev/skills/dev/SKILL.md)
 - [需求说明](SPEC.md)和[设计说明](DESIGN.md)
 
+## 2.3.1 · 脱敏材料外发授权
+
+启动时按[第 14 项](plugins/dev/skills/dev/references/delivery.md#授权先于执行)说明接收方、用途和必要材料。默认未授权。一次同意即可覆盖列明的范围，包括适用的 Pro 批次终审脱敏增量结果摘要。可随时限定“只允许 Pro”“不发源码”或撤回。仅本任务有效，旧版局部许可不扩大。性能摘要和新增范围须另获授权。模型调用及测试仍分别核权，无项目材料的模型可用性测试无需第 14 项。
+
 ## 2.3.0 · 模型配置与测试
 
 输入“查看模型”“模型配置”或 `$dev:config 03` 打开[五列模型专页](plugins/dev/skills/dev/references/config.md#k03-角色及渠道)，查看编号、角色、当前模型、思考深度和最近测试。完整配置仍用四列。A 选配，B 测指定角色，C 测全部，D 恢复单个或全部模型，E 退出。
@@ -78,12 +82,13 @@ DevFlow 是用于需求访谈、开发协作和交付审查的个人 Codex 插�
 
 ### 配置与默认值
 
-内置组合仍为 Solo + Step。用 `$dev:config` 看摘要，`$dev:config-all` 查看[完整四列菜单](plugins/dev/skills/dev/references/config.md#配置显示)的 15 个主项、34 个固定子项。下表仅列变更项及相关设置。默认值来自[内置配置](plugins/dev/skills/dev/references/defaults.json)。覆盖、实际差异、授权和执行限制另列。计算结果及本次任务授权不保存为个人偏好。
+内置组合仍为 Solo + Step。用 `$dev:config` 看摘要，`$dev:config-all` 查看[完整四列菜单](plugins/dev/skills/dev/references/config.md#配置显示)的 15 个主项、30 个固定子项。下表仅列变更项及相关设置。默认值来自[内置配置](plugins/dev/skills/dev/references/defaults.json)。覆盖、实际差异、授权和执行限制另列。计算结果及本次任务授权不保存为个人偏好。
 
 | 编号 | 配置名称 | 可选值 | 默认值 |
 | --- | --- | --- | --- |
 | 10 | 备份模式 | 手动备份 / 每轮自动备份 | 每轮自动备份 |
 | 11 | 自动推送远程仓库 | 开启 / 关闭 | 开启 |
+| 14 | 脱敏材料外发授权 | 授权 / 不授权 | 未授权 |
 | 15.2 | 进度汇报 | 开启 / 关闭 | 关闭 |
 | 15.3 | 需求及设计文档同步 | 开启 / 关闭 | 开启 |
 | 15.6 | 原生 Goal 提示偏好 | 关闭 / 手动创建 / Auto 模式提示 | Auto 模式提示 |
