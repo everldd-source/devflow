@@ -1,4 +1,6 @@
 interface:
   display_name: "DevFlow"
-  short_description: "只读查看协作总菜单、当前组合和权限"
+  short_description: "直接描述开发任务启动协作，单独调用查看菜单和权限"
   default_prompt: "$dev:dev"
+policy:
+  allow_implicit_invocation: true
