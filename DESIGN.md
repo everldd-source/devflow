@@ -1,6 +1,6 @@
 # DevFlow 设计
 
-## 技能入口与名称
+## 2.3.2 技能入口与名称
 
 技能目录名与 `SKILL.md` 的 `name` 一致，`default_prompt` 使用 `$dev:<name>`。宿主菜单显示 `DevFlow` 或 `DevFlow: 英文名称`，插件总菜单省略子入口的品牌前缀。中文短说明标明操作范围。沿用 [G03](plugins/dev/skills/dev/SKILL.md#g03-合并指令) 的指令识别及兼容写法，不另设别名。
 
