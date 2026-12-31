@@ -50,6 +50,6 @@
     "autoPush": true,
     "recoveryRecord": true,
     "goalPolicy": "offer-on-auto",
-    "goalProtection": "strict"
+    "goalProtection": "auto"
   }
 }
