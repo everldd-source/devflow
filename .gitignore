@@ -22,5 +22,6 @@
 !/plugins/dev/skills/dev/references/*.md
 !/plugins/dev/skills/dev/references/defaults.json
 !/docs/acceptance/v2.6.0.md
+!/docs/acceptance/v2.6.1.md
 !/plugins/dev/skills/dev/scripts/goal_consent.py
 !/tests/test_goal_consent.py
