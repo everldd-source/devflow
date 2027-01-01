@@ -1,0 +1,6 @@
+interface:
+  display_name: "DevFlow: Restate"
+  short_description: "反问当前 Agent，核对目标、执行路径和通过标准"
+  default_prompt: "$dev:restate"
+policy:
+  allow_implicit_invocation: false
