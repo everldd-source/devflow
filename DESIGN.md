@@ -1,5 +1,9 @@
 # DevFlow 设计
 
+## 统一汇报样式
+
+[公共卡片样式](plugins/dev/skills/dev/SKILL.md#卡片展示)只约定排版和状态含义。W03、K10、Q04、T01、渠道及 Git 规则各自引用，沿用原有读取和授权边界。[专项结果](plugins/dev/skills/dev/references/delivery.md#专项结果卡片)仅在需要时单列，正式发布与完成共用一张卡。展示复用已有结果，不增加查询、运行步骤或配置项。
+
 ## 任务启动卡片与流程进度
 
 Solo 和 MMD 复用[同一份卡片和流程行](plugins/dev/skills/dev/references/delivery.md#mmd-启动确认)。沿用 P01 至 P10 的核对结果及已有任务记录，按真实状态显示各步骤。首次授权等待与实际开工共用一次启动展示。Goal 生效结果按需补充，Step 停点和 Auto 推进不变。15.2 控制常规进度消息，必要提醒及最终交付独立保留。[任务完成卡片](plugins/dev/skills/dev/references/delivery.md#执行结果展示)复用同一流程行和已有交付证据，替代单独的结束进度行。15.10 控制补充内容详略，统计和清单仍由 15.8、15.9 分别控制。不新增状态存储、配置或审查步骤。
