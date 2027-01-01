@@ -1,6 +1,6 @@
 ---
 name: dev
-description: "Use DevFlow when asked to build software, add or change features, fix bugs, refactor code or implement a discussed plan, even without a command. Do not start delivery for chat, discussion, examples, read-only analysis, standalone skills, deferred implementation or opt-outs. 适用于新建软件、增改功能、修复错误、实施重构或落实已讨论的方案，包括修改 DevFlow 本身。也处理 $dev、$devflow、$dev:dev、组合指令、菜单、原任务及已绑定的 Goal 接续。仅问答、讨论、只读排查或审查、示例、独立专项、暂不实施或明确不用 DevFlow 时不启动交付。"
+description: "Use DevFlow when asked to build software, add or change features, fix bugs, refactor code or implement a discussed plan, even without a command. Do not start delivery for chat, discussion, examples, read-only analysis, standalone skills, deferred implementation or opt-outs. 适用于新建软件、增改功能、修复错误、实施重构或落实已讨论的方案，包括修改 DevFlow 本身。也处理当前授权、到期查询、授权期限调整与撤销，以及 $dev、$devflow、$dev:dev、组合指令、菜单、原任务及已绑定的 Goal 接续。仅问答、讨论、只读排查或审查、示例、独立专项、暂不实施或明确不用 DevFlow 时不启动交付。"
 ---
 
 # DevFlow · 开发协作与多模型交付
@@ -245,6 +245,8 @@ Auto 中断按 C08、受阻按 C03 处理，继续首个具备条件的未完成
 无任务时说明无可恢复任务。多个对象难以区分或关键记录缺失时，只核实影响当前操作的必要信息，不推断授权。
 
 ## G09 设置与执行边界
+
+任何模式执行受限行为、跨任务复用或调整授权前，先按 [K05 授权期限](references/config.md#授权期限) 逐项核对。自然语言查询授权和到期项按 T08 只读处理；只管理授权不自动开工。暂停、撤销、缩短及拒绝先落实。
 
 按 K02 逐字段确定配置来源、编辑基准、期限及实际生效结果。普通配置修改和分项恢复分别按 K02、K10 处理。
 
