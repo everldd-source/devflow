@@ -1,6 +1,6 @@
 # DevFlow 设计
 
-## 开发版 · Solo 按需派工
+## 2.13.1 · Solo 按需派工
 
 仅调整 `roleEnabled.solo.implementer` 的内置值。K02 逐层合并，保留明确关闭，来源不明不放行。K05 引用 [L02](plugins/dev/skills/dev/references/solo.md#l02-子代理与工具) 判定本次派工，初始化与 P10 不为它单独索权。逐功能交付仍由主模型统筹、验收并核实证据。无需新增配置或保存许可。下文历史版本的 Solo 全关预设以本条为准。
 
