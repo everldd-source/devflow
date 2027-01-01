@@ -1,5 +1,9 @@
 # DevFlow 设计
 
+## 任务启动卡片与流程进度
+
+Solo 和 MMD 复用[同一份卡片和流程行](plugins/dev/skills/dev/references/delivery.md#mmd-启动确认)。沿用 P01 至 P10 的核对结果及已有任务记录，按真实状态显示各步骤。首次授权等待与实际开工共用一次启动展示。Goal 生效结果按需补充，Step 停点和 Auto 推进不变。15.2 控制常规进度消息，必要提醒及最终交付独立保留。不新增状态存储、配置或审查步骤。
+
 ## 2.7.0 自然语言启动开发
 
 - **宿主可见性（方案 B）**　保留 17 个入口。Codex CLI 0.180.0 隔离实验仅对当前进程传入 `-c features.omit_skill_descriptions=false`，不写宿主配置。[官方可选设置](https://learn.chatgpt.com/docs/build-skills)影响全部技能，初始列表可能因预算截短。描述可见不保证选中，漏选时用 `$dev:dev` 加任务说明。历史 0/15 与 S7-2 独立样例按各自条件记录，不合并计数，不据此判定当前候选通过。
