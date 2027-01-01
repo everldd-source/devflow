@@ -1,5 +1,9 @@
 # DevFlow 设计
 
+## 开发版 · Solo 按需派工
+
+仅调整 `roleEnabled.solo.implementer` 的内置值。K02 逐层合并，保留明确关闭，来源不明不放行。K05 引用 [L02](plugins/dev/skills/dev/references/solo.md#l02-子代理与工具) 判定本次派工，初始化与 P10 不为它单独索权。逐功能交付仍由主模型统筹、验收并核实证据。无需新增配置或保存许可。下文历史版本的 Solo 全关预设以本条为准。
+
 ## 2.13.0 Continue 来源聊天选择
 
 - **来源。** Continue、总入口和自然语言接续共用 [G08](plugins/dev/skills/dev/SKILL.md#g08-继续与恢复) 与[来源聊天选择](plugins/dev/skills/dev/references/tasks.md#选择接续任务)。本版替换早期按主任务归并来源的逻辑。同项目不同有效开发聊天分别列项，即使对应同一任务。阶段收尾保留有效上下文，协作 Agent、空聊天、查询和重复记录不另列。本地任务记录补证，缺少宿主接口时保留原有本地接续能力。

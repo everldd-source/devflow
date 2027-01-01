@@ -17,7 +17,7 @@
     "neon": "gemini-4-neon-xhigh"
   },
   "roleEnabled": {
-    "solo": { "implementer": false, "pro": false, "cbc": false, "neon": false },
+    "solo": { "implementer": true, "pro": false, "cbc": false, "neon": false },
     "mmd": { "implementer": true, "pro": true, "cbc": true, "neon": true }
   },
   "review": {
