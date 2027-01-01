@@ -111,7 +111,7 @@ description: "Use DevFlow to resume unfinished project work across chats, list p
 | 界面、交互、界面文案或素材 | [界面设计](references/ui-design.md) | 涉及代码同时查编码规范，涉及外部素材按授权和数据保护要求处理。 |
 | 新建项目、需求确认、访谈交接及文档更新 | [项目布局与文档定位](references/delivery.md#项目布局与文档定位)、[需求管理与文档同步](references/delivery.md#需求管理与文档同步) | 核对 15.3 与已有同步结果。实际写入还须核权及执行项目修改前检查。 |
 | 设计审查、重大改动、控制或安全逻辑、复杂缺陷，或其他审查、整改、复核 | [强制咨询与审查复用](references/delivery.md#强制咨询与审查复用)及相应审查条款 | 按工作实质判断，包含只读分析。需外部调用时再查对应渠道，不因义务产生发送权。 |
-| 外部 Pro 调用、上传、会话切换和故障恢复 | [外部 Pro 调用](../external-pro/SKILL.md) | 同时查[渠道就绪和隔离](references/channels.md#外部-pro)及[材料许可](references/delivery.md#授权先于执行)。有审查要求时另核独立性、候选和结论。 |
+| 外部 Pro 调用、上传、会话切换和故障恢复 | [外部 Pro 调用](../external-pro/SKILL.md) | 同时查[渠道就绪和隔离](references/channels.md#外部-pro)及[材料许可](references/delivery.md#授权先于执行)。有审查要求时另核独立性、候选和结论。入口缺失或必要咨询无法完成时，报告原因并提供脱敏手动咨询材料，不另建调用渠道、不代审或跳过。暂停依赖项，继续获准独立工作。 |
 | CBC、Neon 等渠道 | [渠道与隔离](references/channels.md)及[授权范围](references/delivery.md#授权先于执行) | 仅加载当前接收方和共用要求。核实实际权限、材料、角色和结果。 |
 | 构建、测试、打包及产物管理 | [验证边界及批次收尾](references/delivery.md#验证边界及批次收尾) | 核对实际依赖的测试授权及输出目录。Qt 应用测试同时查 [Qt 原生测试](references/delivery.md#qt-原生测试)。 |
 | 程序交付、执行结果和产物展示 | [可执行文件核验与交付](references/delivery.md#可执行文件核验与交付)、[任务执行汇报](references/delivery.md#任务执行汇报) | 只读适用部分。关闭常规展示仍须核实并提供必要交付。 |
