@@ -1,5 +1,9 @@
 # DevFlow 设计
 
+## 开发版 · Auto 集中授权
+
+Auto 入口按 [K05](plugins/dev/skills/dev/references/config.md#授权期限) 逐项筛选，由 [P10](plugins/dev/skills/dev/references/delivery.md#p10-授权交互) 合并呈现。原生选项和正文使用同一编号和范围，答复按原题处理一次。继续使用既有聊天记录、受阻分流和逐次核权，不保存新许可副本。控件无法一次承载全部选择时用一份文字清单。
+
 ## 2.13.1 · Solo 按需派工
 
 仅调整 `roleEnabled.solo.implementer` 的内置值。K02 逐层合并，保留明确关闭，来源不明不放行。K05 引用 [L02](plugins/dev/skills/dev/references/solo.md#l02-子代理与工具) 判定本次派工，初始化与 P10 不为它单独索权。逐功能交付仍由主模型统筹、验收并核实证据。无需新增配置或保存许可。下文历史版本的 Solo 全关预设以本条为准。
