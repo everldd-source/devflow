@@ -67,15 +67,18 @@ Config、Status 及其 All 入口在纯查询时按需读取规则，同轮合�
 
 开发候选将构建与测试输出、分发包和长期证据分开，换路径重建无需携带旧输出。参见[构建输出与迁移](plugins/dev/skills/dev/references/delivery.md#构建输出与迁移)和[增量验收判据](SPEC.md#项目布局与文档路径)。
 
-## 2.1.1 · 独立执行统计
+## 执行汇报（开发分支）
 
-从技能菜单单独调用 `DevFlow: Execution Report`、仅发送 `$dev:execution-report` 或说“本聊天开启执行统计”，从本次回复起在当前聊天的有效上下文中持续显示统计。重复开启只显示一行。说“本聊天关闭执行统计”即可从当前回复起关闭。单用统计不会启动开发、访谈或 Goal。
+从技能菜单单独选择 `DevFlow: Execution Report` 或仅发送 `$dev:execution-report`，从当前回复起在本聊天开启执行统计（15.8）和产物清单（15.9）。两项内置默认均关闭。单用不会启动开发或修改个人默认。只说“开启执行统计”只改统计。
 
-2.1.0 保留原有 16 个入口，新增 [`$dev:execution-report`](plugins/dev/skills/execution-report/SKILL.md)，共 17 个。沿用[执行统计 15.8](plugins/dev/skills/dev/references/config.md#任务执行汇报偏好)，内置默认关闭，升级无需改写个人设置。
+详见[执行汇报](plugins/dev/skills/execution-report/SKILL.md)和[汇报偏好](plugins/dev/skills/dev/references/config.md#任务执行汇报偏好)。v2.7.0 及此前已有此入口的版本，单独调用仍按原有统计规则处理。
 
 | 想做什么 | 可以这样说 |
 | --- | --- |
-| 查询实际状态，不改设置 | 执行统计是否开启？ |
+| 查询两项实际状态 | 执行汇报状态如何？ |
+| 仅关闭清单 | 关闭产物清单 |
+| 仅本轮列产物 | 本轮显示产物清单 |
+| 关闭两项 | 关闭执行汇报 |
 | 只看本轮，或漏报时只补本轮 | 本轮显示执行统计 |
 | 本轮暂时隐藏，下轮按原设置显示 | 本轮不显示执行统计 |
 | 仅对指定开发任务生效 | 本次开发任务开启 15.8 |
@@ -118,7 +121,7 @@ Config、Status 及其 All 入口在纯查询时按需读取规则，同轮合�
 | [CodeGraph](plugins/dev/skills/codegraph/SKILL.md) | `$dev:codegraph` | 检查安装和项目启用状态，启用后优先查代码，不自动建索引。不可用时可用常规查询，未授权不写索引 |
 | [Git](plugins/dev/skills/git/SKILL.md) | `$dev:git` | 单独调用只查仓库、分支、远端及备份设置，提交和推送分别核实权限 |
 | [External Pro](plugins/dev/skills/external-pro/SKILL.md) | `$dev:external-pro` | 按授权向外部 Pro 咨询并核实回复，问题未明确时不发送。沿用用户在 ChatGPT 界面的选择，核实渠道、材料和附件 |
-| [Execution Report](plugins/dev/skills/execution-report/SKILL.md) | `$dev:execution-report` | 主动单独调用从本轮开启本聊天统计，在有效上下文内沿用，可用自然语言关闭 |
+| [Execution Report](plugins/dev/skills/execution-report/SKILL.md) | `$dev:execution-report` | 执行汇报。单独调用在本聊天开启执行统计和产物清单，可分别开关或查询。 |
 
 ### 如何选择 Auto 和 Goal
 

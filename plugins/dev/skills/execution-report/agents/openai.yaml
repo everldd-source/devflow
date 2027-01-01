@@ -1,6 +1,6 @@
 interface:
   display_name: "DevFlow: Execution Report"
-  short_description: "主动单独调用从本轮开启本聊天统计，在有效上下文内沿用，可用自然语言关闭"
+  short_description: "执行汇报。单独调用在本聊天开启执行统计和产物清单，可分别开关或查询"
   default_prompt: "$dev:execution-report"
 policy:
   allow_implicit_invocation: true
