@@ -1,5 +1,9 @@
 # DevFlow 设计
 
+## 开发版 · 普通 Auto 单题授权
+
+[P10](plugins/dev/skills/dev/references/delivery.md#p10-授权交互) 用同一份可见清单生成一个问题，选项按实际编号列明各组期限。[K05](plugins/dev/skills/dev/references/config.md#授权期限) 将本人选择映射回各项，沿用原答与后续变更记录。列表变更不套用旧选项。无新增配置或授权存储。W03 快捷初始化、Step 和 Goal 保持原流程。
+
 ## 2.13.2 · Auto 集中授权
 
 Auto 入口按 [K05](plugins/dev/skills/dev/references/config.md#授权期限) 逐项筛选，由 [P10](plugins/dev/skills/dev/references/delivery.md#p10-授权交互) 合并呈现。原生选项和正文使用同一编号和范围，答复按原题处理一次。继续使用既有聊天记录、受阻分流和逐次核权，不保存新许可副本。控件无法一次承载全部选择时用一份文字清单。
