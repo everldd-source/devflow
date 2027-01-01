@@ -2,9 +2,11 @@
 
 ## 换聊天继续开发
 
-在技能菜单选择 **DevFlow: Continue**，或只发送 `$dev:continue`。只有一项可继续时直接恢复。多项时点选任务并提交，选“暂不继续”则不执行。宿主没有单选控件时按提示回复编号。选择只确定任务，仍须满足原确认和授权要求。
+在技能菜单选择 **DevFlow: Continue**，或只发送 `$dev:continue`。能确认只有一项可继续时直接恢复。多项时点选任务并提交，选“暂不继续”则不执行。宿主没有单选控件时按提示回复编号。选择只确定任务，仍须满足原确认和授权要求。
 
-在同一项目正常结束一个阶段后，在新聊天输入“继续完成这个项目剩余的开发工作”或“继续 DF001”。若宿主未自动选择插件，输入 `$dev:dev 继续这个项目未完成的开发任务`。用“查看这个项目未完成的任务”只读查询。接续时核实进度，沿用该任务的普通设置，仅补问必要许可。原聊天仍在执行、原生目标未决或存在确认停点时不能自动接管。
+在同一项目正常结束一个阶段后，在新聊天输入“继续完成这个项目剩余的开发工作”或“继续 DF001”。若宿主未自动选择插件，输入 `$dev:dev 继续这个项目未完成的开发任务`。用“查看这个项目未完成的任务”只读查询本地任务记录，不检索其他聊天。接续时核实进度，沿用该任务的普通设置，仅补问必要许可。原聊天仍在执行、原生目标未决或存在确认停点时不能自动接管。
+
+明确要求接续时，优先核对本地记录。即使目录为空、没有 Git 或任务文件，也可按需从宿主提供的[同一 Codex 项目聊天](plugins/dev/skills/dev/references/tasks.md#同项目聊天补证)核实任务和进度。仅凭目录名或仓库地址不能认定为同一项目。历史不全时说明能核实的范围，必要时请你指明任务。宿主不提供相关接口时仍可按本地记录接续。
 
 15.5 默认开启。允许写入时，[项目记录](plugins/dev/skills/dev/references/tasks.md)保存在 `.devflow/tasks/<任务号>.md`。迁移项目时保留该目录及实际成果，通常只克隆 Git 拿不到记录。不需要复制 build 或修改已有文档位置。普通 Reset 不更改任务文件。要取消某任务的配置迁移，请明确指定该任务。
 
@@ -124,7 +126,7 @@ Config、Status 及其 All 入口在纯查询时按需读取规则，同轮合�
 | [Solo](plugins/dev/skills/solo/SKILL.md) | `$dev:solo` | 默认由主模型执行，其他角色可单独启用，保留强制咨询 |
 | [MMD](plugins/dev/skills/mmd/SKILL.md) | `$dev:mmd` | 默认启用四个协作角色，按需分工并分别核权 |
 | [Step](plugins/dev/skills/step/SKILL.md) | `$dev:step` | 按交付节点逐步推进，每个节点等待确认 |
-| [Continue](plugins/dev/skills/continue/SKILL.md) | `$dev:continue` | 继续开发，恢复所选任务的进度和有效配置 |
+| [Continue](plugins/dev/skills/continue/SKILL.md) | `$dev:continue` | 在同一 Codex 项目跨聊天继续开发，恢复进度和有效配置 |
 | [Auto](plugins/dev/skills/auto/SKILL.md) | `$dev:auto` | 核对四项任务信息后在授权内连续推进，不请求创建原生 Goal。无目标关联时不依赖原生 Goal 工具 |
 | [Goal](plugins/dev/skills/goal/SKILL.md) | `$dev:goal` | 本人明确请求建立或复用原生 Goal，核实生效后按 Auto 推进 |
 | [Setup](plugins/dev/skills/setup/SKILL.md) | `$dev:setup` | 通过问答设置当前聊天的开发与交付偏好 |

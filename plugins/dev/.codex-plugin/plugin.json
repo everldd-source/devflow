@@ -1,6 +1,6 @@
 {
   "name": "dev",
-  "version": "2.9.2",
+  "version": "2.10.0",
   "description": "可直接用自然语言请求开发软件、增改功能、修复错误或实施重构。DevFlow 支持需求访谈、配置管理和单模型或多模型协作。可选 Step 逐步确认、Auto 连续执行或 Goal 请求原生目标接续，也可独立使用 CodeGraph、Git、外部 Pro 和执行汇报。",
   "author": {
     "name": "DevFlow"
@@ -25,7 +25,7 @@
   "interface": {
     "displayName": "DevFlow",
     "shortDescription": "开发协作与多模型交付",
-    "longDescription": "通过聊天向导配置协作方式和执行节奏，管理需求访谈、开发交付、授权、进度及验收。普通 Auto 独立推进，Goal 核实原生目标后复用 Auto，在宿主提供真实后续回合时核对并接续。也可单独查询代码、管理 Git 备份、调用外部 Pro 或在普通聊天中使用执行汇报，分别控制执行统计与产物清单。",
+    "longDescription": "通过聊天向导配置协作方式和执行节奏，管理需求访谈、开发交付、授权、进度及验收。可用 Continue 在同一 Codex 项目跨聊天继续开发。普通 Auto 独立推进，Goal 核实原生目标后复用 Auto，在宿主提供真实后续回合时核对并接续。也可单独查询代码、管理 Git 备份、调用外部 Pro 或在普通聊天中使用执行汇报，分别控制执行统计与产物清单。",
     "developerName": "DevFlow",
     "category": "Productivity",
     "capabilities": [
