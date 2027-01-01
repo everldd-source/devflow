@@ -1,0 +1,4 @@
+interface:
+  display_name: "DevFlow: Continue"
+  short_description: "继续开发，恢复所选任务的进度和有效配置"
+  default_prompt: "$dev:continue"
