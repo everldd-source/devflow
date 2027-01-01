@@ -61,7 +61,7 @@ description: "Use DevFlow to resume unfinished project work across chats, list p
 | 管理功能 | Config All | `$dev:config-all` | 只读快捷入口，等同 `$dev:config All`，以四列显示 15 个主项及 30 个固定子项，另列生效差异和限制。 |
 | 管理功能 | Status | `$dev:status` | 默认只读简报，`All` 等同“完整”。关联侧聊默认查主聊天，可指定查看本聊天。支持按功能编号或专项查看进度、验证、审查、授权、阻碍及下一步，不推进任务。 |
 | 管理功能 | Status All | `$dev:status-all` | 只读快捷入口，等同 `$dev:status All`，展示简报和适用详情。 |
-| 管理功能 | Restate | `$dev:restate` | 反问当前 Agent，由它复述目标、执行路径和通过标准，不推进任务。 |
+| 管理功能 | Echo | `$dev:echo` | 任务理解核对。当前 Agent 用三问卡片说明目标、执行路径和通过标准，不推进任务。 |
 | 管理功能 | Reset | `$dev:reset` | 恢复个人默认，清除临时配置及授权。保留进度、原任务限制、成果和未完成关卡，不回滚或自动继续。加“预览”只查看影响。 |
 | 管理功能 | DevFlow | `$dev:dev` | 单用查看当前组合、配置及授权。附开发任务时按有效组合启动。 |
 | 独立专项 | CodeGraph | `$dev:codegraph` | 核实安装及项目启用状态，启用后优先查询代码，不自动建索引。 |

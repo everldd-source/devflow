@@ -1,0 +1,6 @@
+interface:
+  display_name: "DevFlow: Echo"
+  short_description: "让 Agent 用自己的话说明任务目标、执行路径及完成标准，供用户核对理解是否一致"
+  default_prompt: "$dev:echo"
+policy:
+  allow_implicit_invocation: false

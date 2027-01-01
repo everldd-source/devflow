@@ -160,7 +160,7 @@ Config、Status 及其 All 入口在纯查询时按需读取规则，同轮合�
 | [Config All](plugins/dev/skills/config-all/SKILL.md) | `$dev:config-all` | 只读查看全部配置、生效差异及限制，等同 `$dev:config All` |
 | [Status](plugins/dev/skills/status/SKILL.md) | `$dev:status` | 只读查看任务简报或指定详情，不推进任务 |
 | [Status All](plugins/dev/skills/status-all/SKILL.md) | `$dev:status-all` | 只读查看完整任务报告，含进度、验证、审查和交付，等同 `$dev:status All` |
-| [Restate](plugins/dev/skills/restate/SKILL.md) | `$dev:restate` | 反问当前 Agent。提出任务后单独选择此项，听它用自己的话说明目标与问题、具体执行路径和通过标准。只回答，不开工。 |
+| [Echo](plugins/dev/skills/echo/SKILL.md) | `$dev:echo` | 任务理解核对。提出任务后选择 `DevFlow: Echo`，让当前 Agent 用一张卡片说明目标与问题、执行路径和通过标准。只回答，不开工。 |
 | [Reset](plugins/dev/skills/reset/SKILL.md) | `$dev:reset` | 恢复个人默认并清除临时设置和授权，保留进度与限制。先看影响可用 `$dev:reset 预览` |
 | [CodeGraph](plugins/dev/skills/codegraph/SKILL.md) | `$dev:codegraph` | 检查安装和项目启用状态，启用后优先查代码，不自动建索引。不可用时可用常规查询，未授权不写索引 |
 | [Git](plugins/dev/skills/git/SKILL.md) | `$dev:git` | 单独调用只查仓库、分支、远端及备份设置，提交和推送分别核实权限 |
