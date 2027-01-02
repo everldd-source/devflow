@@ -1,6 +1,6 @@
 {
   "name": "dev",
-  "version": "2.15.0",
+  "version": "2.16.0",
   "description": "可直接用自然语言请求开发软件、增改功能、修复错误或实施重构。DevFlow 支持需求访谈、配置管理和单模型或多模型协作。可选 Step 逐步确认、Auto 连续执行或 Goal 请求原生目标接续，也可独立使用 CodeGraph、Git、外部 Pro 和执行汇报。",
   "author": {
     "name": "DevFlow"
