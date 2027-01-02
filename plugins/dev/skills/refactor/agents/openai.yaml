@@ -1,0 +1,6 @@
+interface:
+  display_name: "DevFlow: Refactor"
+  short_description: "全项目重构，优化性能、工程质量与用户体验，用实测结果核对改进"
+  default_prompt: "$dev:refactor"
+policy:
+  allow_implicit_invocation: false

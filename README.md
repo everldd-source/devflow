@@ -161,7 +161,7 @@ Config、Status 及其 All 入口在纯查询时按需读取规则，同轮合�
 
 只查阅专项不启动向导、开发或 Goal。缺少必要规则时按 [G04](plugins/dev/skills/dev/SKILL.md#g04-按需加载) 处理，仅暂停无法满足要求的操作。
 
-当前共 19 个入口。技能菜单中的子入口带有 `DevFlow:` 前缀。Solo 或 MMD 均可搭配 Step、Auto 或 Goal。
+当前共 20 个入口。技能菜单中的子入口带有 `DevFlow:` 前缀。Solo 或 MMD 均可搭配 Step、Auto 或 Goal。
 
 | 英文名称 | 调用指令 | 用途 |
 | --- | --- | --- |
@@ -178,6 +178,7 @@ Config、Status 及其 All 入口在纯查询时按需读取规则，同轮合�
 | [Config All](plugins/dev/skills/config-all/SKILL.md) | `$dev:config-all` | 只读查看全部配置、生效差异及限制，等同 `$dev:config All` |
 | [Status](plugins/dev/skills/status/SKILL.md) | `$dev:status` | 只读查看任务简报或指定详情，不推进任务 |
 | [Status All](plugins/dev/skills/status-all/SKILL.md) | `$dev:status-all` | 只读查看完整任务报告，含进度、验证、审查和交付，等同 `$dev:status All` |
+| [Refactor](plugins/dev/skills/refactor/SKILL.md) | `$dev:refactor` | 全项目重构。先留存基准、截图及功能清单，再优化性能、工程质量与体验，按实测结果交付。 |
 | [Echo](plugins/dev/skills/echo/SKILL.md) | `$dev:echo` | 任务理解核对。提出任务后选择 `DevFlow: Echo`，让当前 Agent 用一张卡片说明目标与问题、执行路径和通过标准。只回答，不开工。 |
 | [Reset](plugins/dev/skills/reset/SKILL.md) | `$dev:reset` | 恢复个人默认并清除临时设置和授权，保留进度与限制。先看影响可用 `$dev:reset 预览` |
 | [CodeGraph](plugins/dev/skills/codegraph/SKILL.md) | `$dev:codegraph` | 检查安装和项目启用状态，启用后优先查代码，不自动建索引。不可用时可用常规查询，未授权不写索引 |
